@@ -20,6 +20,7 @@ You need:
 - Git
 - Python 3.11+
 - Node.js 18+ (includes npm)
+- ollama and at least one open-source language model installed (optional, if wanting to use local models in addition to/instead of API-based models)
 - uv:
     ```bash
     curl -LsSf https://astral.sh/uv/install.sh | sh
