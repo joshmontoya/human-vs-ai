@@ -1,0 +1,47 @@
+# pyproject.toml – backend
+
+[project]
+name = "human_vs_ai"
+version = "0.5.0"
+description = "FastAPI backend for human vs. ai app"
+requires-python = ">=3.11,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Josh Montoya", email = "josh.p.montoya@gmail.com" }]
+
+dependencies = [
+    "fastapi[standard]>=0.115.0",
+    "sqlalchemy>=2.0",
+    "pandas>=2.0",
+    "python-dotenv>=1.0",
+    "anyio>=4.0",
+    "beautifulsoup4>=4.12",
+    "openai>=1.50",
+    "aioconsole>=0.7",
+    "requests>=2.31",
+]
+
+[dependency-groups]
+dev = [
+  "pytest>=8.0",
+  "pytest-asyncio>=0.23",
+  "ruff>=0.6",
+  "mypy>=1.11",
+  "httpx>=0.27",
+  "pre-commit>=3.5",
+]
+
+
+# Console‑scripts (exposed via `uv run <name>`)
+[project.scripts]
+create-tables   = "database.create_tables:main"
+seed-words      = "database.seed_data:seed_words_table"
+update-words    = "database.seed_data:update_words_table"
+clear-games     = "database.seed_data:clear_word_guess_games_table"
+
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]

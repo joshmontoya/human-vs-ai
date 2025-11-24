@@ -1,0 +1,21 @@
+{
+  // Always use the uv-created venv in backend/.venv
+  "python.defaultInterpreterPath": "${workspaceFolder}/backend/.venv",
+
+  // Auto-activate the venv automatically when you open a terminal in VS Code
+  "python.terminal.activateEnvironment": true,
+
+  // Optional but nice — makes imports work without PYTHONPATH hacks
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/backend"
+  ],
+
+  // If you use Ruff, mypy, etc.
+  "python.linting.enabled": true,
+  "python.linting.ruffEnabled": true,
+  "python.formatting.provider": "ruff",
+
+  // Auto-save so you never forget
+  "files.autoSave": "afterDelay",
+  "files.autoSaveDelay": 1000
+}
