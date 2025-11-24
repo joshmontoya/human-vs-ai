@@ -3,7 +3,7 @@
 ## About
 
 Human Vs. AI is a project that pits human intelligence against generative artificial intelligence (LLMs) in thinking games. This project is currently under development.
-At this time this is more of just a fun project for me that takes high-level LLM prompt-based techniques to guide a user's chosen LLM in playing game(s). For now the only game is a "Wordle"-type game. In addition, I have no desire to monetize the app or scale LLM capabilities to beyond current design (tool calling, MCP, agentic frameworks, etc.).
+At this time this is more of just a fun project for me that takes high-level LLM prompt-based techniques to guide a user's chosen LLM in playing game(s). For now the only game is a "Wordle"-type game. And not necessarily looking to monetize the app or scale LLM capabilities to beyond current design (tool calling, MCP, agentic frameworks, etc.).
 
 ## Features
 
